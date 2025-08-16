@@ -1,0 +1,34 @@
+{
+  "name": "test",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "migrate": "node src/db/migrations/migrate.js",
+    "seed:zones": "node src/scripts/seed-zones.js",
+    "fetch:now": "node src/scripts/fetch-now.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.11.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "http-errors": "^2.0.0",
+    "joi": "^17.13.3",
+    "morgan": "^1.10.1",
+    "mysql2": "^3.14.3",
+    "node-cron": "^4.2.1",
+    "p-limit": "^6.2.0",
+    "@turf/turf": "^7.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  },
+  "type": "module",
+  "description": ""
+}
